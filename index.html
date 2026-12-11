@@ -5,6 +5,8 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>¡Llave Maestra! Ritmo de lucha libre</title>
 <meta name="theme-color" content="#2a0f5c">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icons/icon-192.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Bangers&family=Bungee&family=Exo+2:wght@600;800&display=swap" rel="stylesheet">
 <style>
@@ -771,5 +773,6 @@ window.llave = {G, start, chart, songTime, mouseHit, chars: CHARS, HELD, THROWN,
 if (document.fonts) Promise.all([document.fonts.load('40px Bangers'), document.fonts.load('40px Bungee')]).then(() => { Object.keys(LBL).forEach(k => delete LBL[k]); redrawAll(); }).catch(() => {});
 }
 </script>
+<script>if ('serviceWorker' in navigator && location.protocol === 'https:') navigator.serviceWorker.register('sw.js').catch(() => {});</script>
 </body>
 </html>

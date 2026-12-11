@@ -1,0 +1,18 @@
+{
+  "name": "¡Llave Maestra! Ritmo de lucha libre",
+  "short_name": "Llave Maestra",
+  "description": "Juego de ritmo de lucha libre: golpea al compás de la cumbia, esquiva planchas y huracarranas, y atrapa luchadores en el aire para aventarlos fuera del ring.",
+  "lang": "es",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "landscape",
+  "background_color": "#2a0f5c",
+  "theme_color": "#2a0f5c",
+  "categories": ["games", "music", "sports"],
+  "icons": [
+    {"src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
